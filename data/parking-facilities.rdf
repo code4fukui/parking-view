@@ -1,0 +1,546 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:sac="http://statdb.nstac.go.jp/lod/sac/C"
+    xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+    xmlns:odp="http://odp.jig.jp/odp/1.0#"
+    xmlns:schema="http://schema.org/"
+    xmlns:jrrk="http://purl.org/jrrk#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ipa="http://imi.ipa.go.jp/ns/core/rdf#"
+    xmlns:ic="http://imi.go.jp/ns/core/rdf#"
+    xmlns:cal="http://www.w3.org/2002/12/cal/icaltzd#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:gr="http://purl.org/goodrelations/v1#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:georss="http://www.georss.org/georss"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:qb="http://purl.org/linked-data/cube#"
+    xmlns:bibo="http://purl.org/ontology/bibo/"
+    xmlns:dcat="http://www.w3.org/ns/dcat#"
+    xmlns:parkingfacility="http://data.city.sabae.lg.jp/rdf/201#"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:pc="http://purl.org/procurement/public-contracts#">
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E9%AF%96%E6%B1%9F%E9%A7%85%E6%9D%B1%E7%AC%AC2%E9%A7%90%E8%BB%8A%E5%A0%B4/35.943177/136.189544">
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A0">
+        <ipa:表記 xml:lang="ja">JR鯖江駅東第2駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR鯖江駅東第2駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <ic:住所>
+      <rdf:Description rdf:nodeID="A1">
+        <ipa:表記 xml:lang="ja">鯖江市柳町1丁目10番16号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市柳町1丁目10番16号</ic:表記>
+        <rdfs:label>鯖江市柳町1丁目10番16号</rdfs:label>
+      </rdf:Description>
+    </ic:住所>
+    <geo:lat>35.943177</geo:lat>
+    <odp:contact>
+      <rdf:Description rdf:nodeID="A2">
+        <schema:telephone>0120-03-6548</schema:telephone>
+        <rdfs:label>アマノマネジメントサービス㈱</rdfs:label>
+      </rdf:Description>
+    </odp:contact>
+    <ic:名称 rdf:nodeID="A0"/>
+    <rdfs:label xml:lang="ja">JR鯖江駅東第2駐車場</rdfs:label>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ipa:住所 rdf:nodeID="A1"/>
+    <ic:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.943177/+136.189544/">
+        <ipa:経度>+136.189544</ipa:経度>
+        <ic:経度>+136.189544</ic:経度>
+        <ipa:緯度>+35.943177</ipa:緯度>
+        <ic:緯度>+35.943177</ic:緯度>
+      </rdf:Description>
+    </ic:地理座標>
+    <ipa:駐車場>
+      <rdf:Description rdf:nodeID="A3">
+        <ipa:収容台数>79</ipa:収容台数>
+        <ic:収容台数>79</ic:収容台数>
+      </rdf:Description>
+    </ipa:駐車場>
+    <geo:long>136.189544</geo:long>
+    <ic:駐車場 rdf:nodeID="A3"/>
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/03.jpg"/>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <jrrk:address>鯖江市柳町1丁目10番16号</jrrk:address>
+    <ic:種別>市営駐車場</ic:種別>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/03.jpg"/>
+    <jrrk:category>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4">
+        <rdfs:label>市営駐車場</rdfs:label>
+      </rdf:Description>
+    </jrrk:category>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/03.jpg"/>
+    <jrrk:capacity>79</jrrk:capacity>
+    <ipa:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.943177/+136.189544/"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E9%AF%96%E6%B1%9F%E9%A7%85%E6%9D%B1%E7%AC%AC3%E9%A7%90%E8%BB%8A%E5%A0%B4/35.943554/136.189464">
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/04.jpg"/>
+    <odp:contact rdf:nodeID="A2"/>
+    <jrrk:capacity>36</jrrk:capacity>
+    <ic:種別>市営駐車場</ic:種別>
+    <geo:long>136.189464</geo:long>
+    <ic:住所>
+      <rdf:Description rdf:nodeID="A4">
+        <ipa:表記 xml:lang="ja">鯖江市柳町1丁目2番23号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市柳町1丁目2番23号</ic:表記>
+        <rdfs:label>鯖江市柳町1丁目2番23号</rdfs:label>
+      </rdf:Description>
+    </ic:住所>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A5">
+        <ipa:収容台数>36</ipa:収容台数>
+        <ic:収容台数>36</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ic:名称>
+      <rdf:Description rdf:nodeID="A6">
+        <ipa:表記 xml:lang="ja">JR鯖江駅東第3駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR鯖江駅東第3駐車場</ic:表記>
+      </rdf:Description>
+    </ic:名称>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <ipa:駐車場 rdf:nodeID="A5"/>
+    <ipa:名称 rdf:nodeID="A6"/>
+    <geo:lat>35.943554</geo:lat>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/04.jpg"/>
+    <ipa:住所 rdf:nodeID="A4"/>
+    <rdfs:label xml:lang="ja">JR鯖江駅東第3駐車場</rdfs:label>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.943554/+136.189464/">
+        <ipa:経度>+136.189464</ipa:経度>
+        <ic:経度>+136.189464</ic:経度>
+        <ipa:緯度>+35.943554</ipa:緯度>
+        <ic:緯度>+35.943554</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/04.jpg"/>
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <jrrk:address>鯖江市柳町1丁目2番23号</jrrk:address>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.943554/+136.189464/"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E9%AF%96%E6%B1%9F%E9%A7%85%E5%89%8D%E9%A7%90%E8%BB%8A%E5%A0%B4/35.943146/136.188219">
+    <geo:long>136.188219</geo:long>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A7">
+        <ipa:収容台数>31</ipa:収容台数>
+        <ic:収容台数>31</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A8">
+        <ipa:表記 xml:lang="ja">JR鯖江駅前駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR鯖江駅前駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/01.jpg"/>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/01.jpg"/>
+    <jrrk:address>鯖江市日の出町2番2号</jrrk:address>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ic:種別>市営駐車場</ic:種別>
+    <ipa:住所>
+      <rdf:Description rdf:nodeID="A9">
+        <ipa:表記 xml:lang="ja">鯖江市日の出町2番2号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市日の出町2番2号</ic:表記>
+        <rdfs:label>鯖江市日の出町2番2号</rdfs:label>
+      </rdf:Description>
+    </ipa:住所>
+    <rdfs:label xml:lang="ja">JR鯖江駅前駐車場</rdfs:label>
+    <geo:lat>35.943146</geo:lat>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <ipa:駐車場 rdf:nodeID="A7"/>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.943146/+136.188219/">
+        <ipa:経度>+136.188219</ipa:経度>
+        <ic:経度>+136.188219</ic:経度>
+        <ipa:緯度>+35.943146</ipa:緯度>
+        <ic:緯度>+35.943146</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <odp:contact rdf:nodeID="A2"/>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/01.jpg"/>
+    <jrrk:capacity>31</jrrk:capacity>
+    <schema:price xml:lang="ja">最初の1時間以内は無料。それ以降1時間までごとに100円加算。</schema:price>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <ic:名称 rdf:nodeID="A8"/>
+    <ic:住所 rdf:nodeID="A9"/>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.943146/+136.188219/"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E5%8C%97%E9%AF%96%E6%B1%9F%E9%A7%85%E7%AC%AC3%E9%A7%90%E8%BB%8A%E5%A0%B4/35.971227/136.197307">
+    <ic:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.971227/+136.197307/">
+        <ipa:経度>+136.197307</ipa:経度>
+        <ic:経度>+136.197307</ic:経度>
+        <ipa:緯度>+35.971227</ipa:緯度>
+        <ic:緯度>+35.971227</ic:緯度>
+      </rdf:Description>
+    </ic:地理座標>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/07.jpg"/>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A10">
+        <ipa:収容台数>35</ipa:収容台数>
+        <ic:収容台数>35</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <geo:lat>35.971227</geo:lat>
+    <odp:monthlyCharge xml:lang="ja">1箇月　3,500円</odp:monthlyCharge>
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <odp:contact rdf:nodeID="A2"/>
+    <rdfs:label xml:lang="ja">JR北鯖江駅第3駐車場</rdfs:label>
+    <ipa:住所>
+      <rdf:Description rdf:nodeID="A11">
+        <ipa:表記 xml:lang="ja">鯖江市神中町1丁目5番30号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市神中町1丁目5番30号</ic:表記>
+        <rdfs:label>鯖江市神中町1丁目5番30号</rdfs:label>
+      </rdf:Description>
+    </ipa:住所>
+    <jrrk:monthlyCharge xml:lang="ja">1箇月　3,500円</jrrk:monthlyCharge>
+    <jrrk:capacity>35</jrrk:capacity>
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A12">
+        <ipa:表記 xml:lang="ja">JR北鯖江駅第3駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR北鯖江駅第3駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <ic:種別>市営駐車場</ic:種別>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/07.jpg"/>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <geo:long>136.197307</geo:long>
+    <ic:住所 rdf:nodeID="A11"/>
+    <ipa:駐車場 rdf:nodeID="A10"/>
+    <jrrk:address>鯖江市神中町1丁目5番30号</jrrk:address>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ipa:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.971227/+136.197307/"/>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/07.jpg"/>
+    <ic:名称 rdf:nodeID="A12"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#%E5%9A%AE%E9%99%BD%E4%BC%9A%E9%A4%A8%E5%89%8D%E9%A7%90%E8%BB%8A%E5%A0%B4/35.947771/136.180548">
+    <jrrk:capacity>208</jrrk:capacity>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/09.jpg"/>
+    <geo:lat>35.947771</geo:lat>
+    <odp:weightLimit>2.5</odp:weightLimit>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A13">
+        <ipa:収容台数>208</ipa:収容台数>
+        <ic:収容台数>208</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <jrrk:widthLimit>1.9</jrrk:widthLimit>
+    <geo:long>136.180548</geo:long>
+    <ipa:駐車場 rdf:nodeID="A13"/>
+    <jrrk:heightLimit>2.1</jrrk:heightLimit>
+    <odp:heightLimit>2.1</odp:heightLimit>
+    <odp:widthLimit>1.9</odp:widthLimit>
+    <jrrk:weightLimit>2.5</jrrk:weightLimit>
+    <jrrk:contact>
+      <rdf:Description rdf:nodeID="A14">
+        <schema:telephone>0778-51-5464</schema:telephone>
+        <rdfs:label>㈱きょうよう企画</rdfs:label>
+      </rdf:Description>
+    </jrrk:contact>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <odp:lengthLimit>5</odp:lengthLimit>
+    <ic:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.947771/+136.180548/">
+        <ipa:経度>+136.180548</ipa:経度>
+        <ic:経度>+136.180548</ic:経度>
+        <ipa:緯度>+35.947771</ipa:緯度>
+        <ic:緯度>+35.947771</ic:緯度>
+      </rdf:Description>
+    </ic:地理座標>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/09.jpg"/>
+    <ic:種別>市営駐車場</ic:種別>
+    <ic:名称>
+      <rdf:Description rdf:nodeID="A15">
+        <ipa:表記 xml:lang="ja">嚮陽会館前駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">嚮陽会館前駐車場</ic:表記>
+      </rdf:Description>
+    </ic:名称>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/09.jpg"/>
+    <jrrk:address>鯖江市桜町2丁目7番48―1号</jrrk:address>
+    <schema:price xml:lang="ja">最初の2時間以内は無料。それ以降22時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <ipa:名称 rdf:nodeID="A15"/>
+    <odp:contact rdf:nodeID="A14"/>
+    <ic:住所>
+      <rdf:Description rdf:nodeID="A16">
+        <ipa:表記 xml:lang="ja">鯖江市桜町2丁目7番48―1号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市桜町2丁目7番48―1号</ic:表記>
+        <rdfs:label>鯖江市桜町2丁目7番48―1号</rdfs:label>
+      </rdf:Description>
+    </ic:住所>
+    <ipa:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.947771/+136.180548/"/>
+    <ipa:住所 rdf:nodeID="A16"/>
+    <rdfs:label xml:lang="ja">嚮陽会館前駐車場</rdfs:label>
+    <jrrk:lengthLimit>5</jrrk:lengthLimit>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#%E9%AF%96%E6%B1%9F%E5%B8%82%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%89%8D%E9%A7%90%E8%BB%8A%E5%A0%B4/35.943294/136.197334">
+    <ic:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.943294/+136.197334/">
+        <ipa:経度>+136.197334</ipa:経度>
+        <ic:経度>+136.197334</ic:経度>
+        <ipa:緯度>+35.943294</ipa:緯度>
+        <ic:緯度>+35.943294</ic:緯度>
+      </rdf:Description>
+    </ic:地理座標>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/10.jpg"/>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <ipa:駐車場>
+      <rdf:Description rdf:nodeID="A17">
+        <ipa:収容台数>300</ipa:収容台数>
+        <ic:収容台数>300</ic:収容台数>
+      </rdf:Description>
+    </ipa:駐車場>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <rdfs:label xml:lang="ja">鯖江市文化センター前駐車場</rdfs:label>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/10.jpg"/>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <ic:名称>
+      <rdf:Description rdf:nodeID="A18">
+        <ipa:表記 xml:lang="ja">鯖江市文化センター前駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市文化センター前駐車場</ic:表記>
+      </rdf:Description>
+    </ic:名称>
+    <ipa:住所>
+      <rdf:Description rdf:nodeID="A19">
+        <ipa:表記 xml:lang="ja">鯖江市東鯖江3丁目1番18号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市東鯖江3丁目1番18号</ic:表記>
+        <rdfs:label>鯖江市東鯖江3丁目1番18号</rdfs:label>
+      </rdf:Description>
+    </ipa:住所>
+    <ipa:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.943294/+136.197334/"/>
+    <schema:price xml:lang="ja">最初の4時間以内は無料。それ以降20時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <ipa:名称 rdf:nodeID="A18"/>
+    <jrrk:capacity>300</jrrk:capacity>
+    <ic:駐車場 rdf:nodeID="A17"/>
+    <geo:lat>35.943294</geo:lat>
+    <ic:住所 rdf:nodeID="A19"/>
+    <ic:種別>市営駐車場</ic:種別>
+    <odp:contact rdf:nodeID="A2"/>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/10.jpg"/>
+    <jrrk:address>鯖江市東鯖江3丁目1番18号</jrrk:address>
+    <geo:long>136.197334</geo:long>
+  </jrrk:ParkingFacility>
+  <odp:Dataset rdf:about="http://data.city.sabae.lg.jp/rdf/201">
+    <dc:title>駐車場情報</dc:title>
+    <dc:creator>福井県鯖江市</dc:creator>
+    <schema:version>2</schema:version>
+    <odp:target rdf:resource="http://purl.org/jrrk#ParkingFacility"/>
+    <dcterms:created>2022-09-12</dcterms:created>
+    <dcterms:publisher rdf:parseType="Resource">
+      <odp:refArea rdf:resource="http://data.e-stat.go.jp/lod/sac/C18207"/>
+      <rdfs:label>福井県鯖江市</rdfs:label>
+      <odp:refArea rdf:resource="http://statdb.nstac.go.jp/lod/sac/C18207"/>
+    </dcterms:publisher>
+    <dcat:theme rdf:resource="http://purl.org/jrrk#ParkingFacility"/>
+    <dcterms:references rdf:resource="http://ckan.odp.jig.jp/dataset/jp-fukui-sabae-201-odp"/>
+    <dcterms:modified>2022-09-12</dcterms:modified>
+  </odp:Dataset>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E5%BA%83%E5%A0%B4%E9%A7%90%E8%BB%8A%E5%A0%B4/35.947841/136.18197">
+    <ic:名称>
+      <rdf:Description rdf:nodeID="A20">
+        <ipa:表記 xml:lang="ja">ふれあい広場駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">ふれあい広場駐車場</ic:表記>
+      </rdf:Description>
+    </ic:名称>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/08.jpg"/>
+    <jrrk:weightLimit>2.5</jrrk:weightLimit>
+    <jrrk:lengthLimit>5</jrrk:lengthLimit>
+    <schema:price xml:lang="ja">最初の2時間以内は無料。それ以降22時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A21">
+        <ipa:収容台数>120</ipa:収容台数>
+        <ic:収容台数>120</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <ipa:駐車場 rdf:nodeID="A21"/>
+    <ic:種別>市営駐車場</ic:種別>
+    <ipa:住所>
+      <rdf:Description rdf:nodeID="A22">
+        <ipa:表記 xml:lang="ja">鯖江市桜町3丁目4番34―1号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市桜町3丁目4番34―1号</ic:表記>
+        <rdfs:label>鯖江市桜町3丁目4番34―1号</rdfs:label>
+      </rdf:Description>
+    </ipa:住所>
+    <jrrk:address>鯖江市桜町3丁目4番34―1号</jrrk:address>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.947841/+136.181970/">
+        <ipa:経度>+136.181970</ipa:経度>
+        <ic:経度>+136.181970</ic:経度>
+        <ipa:緯度>+35.947841</ipa:緯度>
+        <ic:緯度>+35.947841</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <odp:lengthLimit>5</odp:lengthLimit>
+    <jrrk:widthLimit>1.9</jrrk:widthLimit>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/08.jpg"/>
+    <geo:lat>35.947841</geo:lat>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.947841/+136.181970/"/>
+    <jrrk:heightLimit>2.1</jrrk:heightLimit>
+    <odp:widthLimit>1.9</odp:widthLimit>
+    <odp:contact rdf:nodeID="A14"/>
+    <jrrk:contact rdf:nodeID="A14"/>
+    <ipa:名称 rdf:nodeID="A20"/>
+    <ic:住所 rdf:nodeID="A22"/>
+    <rdfs:label xml:lang="ja">ふれあい広場駐車場</rdfs:label>
+    <geo:long>136.18197</geo:long>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <odp:heightLimit>2.1</odp:heightLimit>
+    <jrrk:capacity>120</jrrk:capacity>
+    <odp:weightLimit>2.5</odp:weightLimit>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/08.jpg"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E9%AF%96%E6%B1%9F%E9%A7%85%E6%9D%B1%E7%AC%AC1%E9%A7%90%E8%BB%8A%E5%A0%B4/35.943033/136.1894228">
+    <jrrk:address>鯖江市柳町1丁目1番1号</jrrk:address>
+    <ic:種別>市営駐車場</ic:種別>
+    <jrrk:capacity>97</jrrk:capacity>
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <geo:long>136.1894228</geo:long>
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A23">
+        <ipa:表記 xml:lang="ja">JR鯖江駅東第1駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR鯖江駅東第1駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <ic:名称 rdf:nodeID="A23"/>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/02.jpg"/>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.943033/+136.189423/">
+        <ipa:経度>+136.189423</ipa:経度>
+        <ic:経度>+136.189423</ic:経度>
+        <ipa:緯度>+35.943033</ipa:緯度>
+        <ic:緯度>+35.943033</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A24">
+        <ipa:収容台数>97</ipa:収容台数>
+        <ic:収容台数>97</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <geo:lat>35.943033</geo:lat>
+    <ic:住所>
+      <rdf:Description rdf:nodeID="A25">
+        <ipa:表記 xml:lang="ja">鯖江市柳町1丁目1番1号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市柳町1丁目1番1号</ic:表記>
+        <rdfs:label>鯖江市柳町1丁目1番1号</rdfs:label>
+      </rdf:Description>
+    </ic:住所>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <rdfs:label xml:lang="ja">JR鯖江駅東第1駐車場</rdfs:label>
+    <ipa:駐車場 rdf:nodeID="A24"/>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/02.jpg"/>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ipa:住所 rdf:nodeID="A25"/>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/02.jpg"/>
+    <odp:contact rdf:nodeID="A2"/>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.943033/+136.189423/"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E5%8C%97%E9%AF%96%E6%B1%9F%E9%A7%85%E7%AC%AC2%E9%A7%90%E8%BB%8A%E5%A0%B4/35.971158/136.197994">
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <ipa:駐車場>
+      <rdf:Description rdf:nodeID="A26">
+        <ipa:収容台数>57</ipa:収容台数>
+        <ic:収容台数>57</ic:収容台数>
+      </rdf:Description>
+    </ipa:駐車場>
+    <jrrk:capacity>57</jrrk:capacity>
+    <odp:monthlyCharge xml:lang="ja">1箇月　3,500円</odp:monthlyCharge>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.971158/+136.197994/">
+        <ipa:経度>+136.197994</ipa:経度>
+        <ic:経度>+136.197994</ic:経度>
+        <ipa:緯度>+35.971158</ipa:緯度>
+        <ic:緯度>+35.971158</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <ic:種別>市営駐車場</ic:種別>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/06.jpg"/>
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A27">
+        <ipa:表記 xml:lang="ja">JR北鯖江駅第2駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR北鯖江駅第2駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ic:駐車場 rdf:nodeID="A26"/>
+    <jrrk:address>鯖江市神中町1丁目10番26号</jrrk:address>
+    <odp:contact rdf:nodeID="A2"/>
+    <jrrk:monthlyCharge xml:lang="ja">1箇月　3,500円</jrrk:monthlyCharge>
+    <ipa:住所>
+      <rdf:Description rdf:nodeID="A28">
+        <ipa:表記 xml:lang="ja">鯖江市神中町1丁目10番26号</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市神中町1丁目10番26号</ic:表記>
+        <rdfs:label>鯖江市神中町1丁目10番26号</rdfs:label>
+      </rdf:Description>
+    </ipa:住所>
+    <rdfs:label xml:lang="ja">JR北鯖江駅第2駐車場</rdfs:label>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/06.jpg"/>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.971158/+136.197994/"/>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <ic:住所 rdf:nodeID="A28"/>
+    <geo:long>136.197994</geo:long>
+    <ic:名称 rdf:nodeID="A27"/>
+    <geo:lat>35.971158</geo:lat>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/06.jpg"/>
+  </jrrk:ParkingFacility>
+  <jrrk:ParkingFacility rdf:about="http://data.city.sabae.lg.jp/rdf/201#JR%E5%8C%97%E9%AF%96%E6%B1%9F%E9%A7%85%E7%AC%AC1%E9%A7%90%E8%BB%8A%E5%A0%B4/35.971262/136.198766">
+    <ic:住所>
+      <rdf:Description rdf:nodeID="A29">
+        <ipa:表記 xml:lang="ja">鯖江市下河端町第61号5番地3</ipa:表記>
+        <ic:表記 xml:lang="ja">鯖江市下河端町第61号5番地3</ic:表記>
+        <rdfs:label>鯖江市下河端町第61号5番地3</rdfs:label>
+      </rdf:Description>
+    </ic:住所>
+    <ipa:地理座標>
+      <rdf:Description rdf:about="http://odp.jig.jp/res/geopoint/+35.971262/+136.198766/">
+        <ipa:経度>+136.198766</ipa:経度>
+        <ic:経度>+136.198766</ic:経度>
+        <ipa:緯度>+35.971262</ipa:緯度>
+        <ic:緯度>+35.971262</ic:緯度>
+      </rdf:Description>
+    </ipa:地理座標>
+    <geo:lat>35.971262</geo:lat>
+    <jrrk:contact rdf:nodeID="A2"/>
+    <ipa:住所 rdf:nodeID="A29"/>
+    <ipa:名称>
+      <rdf:Description rdf:nodeID="A30">
+        <ipa:表記 xml:lang="ja">JR北鯖江駅第1駐車場</ipa:表記>
+        <ic:表記 xml:lang="ja">JR北鯖江駅第1駐車場</ic:表記>
+      </rdf:Description>
+    </ipa:名称>
+    <ic:駐車場>
+      <rdf:Description rdf:nodeID="A31">
+        <ipa:収容台数>67</ipa:収容台数>
+        <ic:収容台数>67</ic:収容台数>
+      </rdf:Description>
+    </ic:駐車場>
+    <ipa:種別>市営駐車場</ipa:種別>
+    <odp:contact rdf:nodeID="A2"/>
+    <ipa:駐車場 rdf:nodeID="A31"/>
+    <geo:long>136.198766</geo:long>
+    <ic:種別>市営駐車場</ic:種別>
+    <rdfs:label xml:lang="ja">JR北鯖江駅第1駐車場</rdfs:label>
+    <odp:monthlyCharge xml:lang="ja">1箇月　3,500円</odp:monthlyCharge>
+    <schema:image rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/05.jpg"/>
+    <ic:地理座標 rdf:resource="http://odp.jig.jp/res/geopoint/+35.971262/+136.198766/"/>
+    <jrrk:address>鯖江市下河端町第61号5番地3</jrrk:address>
+    <ipa:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/05.jpg"/>
+    <jrrk:capacity>67</jrrk:capacity>
+    <ic:画像 rdf:resource="http://www3.city.sabae.fukui.jp/xml/parking/05.jpg"/>
+    <schema:price xml:lang="ja">最初の24時間以内は300円。それ以降24時間までごとに700円加算。</schema:price>
+    <jrrk:category rdf:resource="http://odp.jig.jp/res/category/%E5%B8%82%E5%96%B6%E9%A7%90%E8%BB%8A%E5%A0%B4"/>
+    <jrrk:monthlyCharge xml:lang="ja">1箇月　3,500円</jrrk:monthlyCharge>
+    <ic:名称 rdf:nodeID="A30"/>
+  </jrrk:ParkingFacility>
+</rdf:RDF>
