@@ -41,7 +41,7 @@ update();
 
 ## オープンデータ
 
-本プロジェクトは鯖江市が提供するオープンデータを利用しています。
+同梱の駐車場施設RDFは、福井県鯖江市が提供するオープンデータです。[CC BY 2.1 JP](https://creativecommons.org/licenses/by/2.1/jp/)
 
 - [駐車場(福井県鯖江市) - ParkingFacility - オープンデータプラットフォーム | データカタログサイト](https://ckan.odp.jig.jp/ja/dataset/jp-fukui-sabae-953-odp/resource/f4c10f77-cd9e-471e-a2c5-67198371604d)
 
