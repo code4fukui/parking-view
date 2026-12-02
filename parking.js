@@ -1,19 +1,22 @@
-import { fetchViaProxy } from "./fetchViaProxy.js";
 import { CSV } from "https://js.sabae.cc/CSV.js";
 import { XML } from "https://js.sabae.cc/XML.js";
 
 const fetchParkingInfo = async () => {
-  const url = "https://data.odp.jig.jp/rdf/jp/fukui/sabae/201.rdf";
-  const xml = await fetchViaProxy(url);
-  const json = XML.toJSON(xml);
-  return json;
+  const url = new URL("./data/parking-facilities.rdf", import.meta.url);
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`Parking information request failed: ${response.status}`);
+  }
+  return XML.toJSON(await response.text());
 };
 
 const fetchParkingData = async () => {
-  const url = "http://mixsoda.io:2048/testtest_b.csv?from=-6000000";
-  //const url = "http://mixsoda.io:2048/testtest.csv?from=-6000000";
-  //const url = "http://mixsoda.io:2048/testtest.csv?from=-6";
-  const csv = await fetchViaProxy(url);
+  const url = "https://mixsoda.io:2048/testtest_b.csv?from=-6000000";
+  const response = await fetch(url, { cache: "no-store" });
+  if (!response.ok) {
+    throw new Error(`Parking status request failed: ${response.status}`);
+  }
+  const csv = await response.text();
   const data = CSV.toJSON(CSV.decode(csv));
   //console.log(data);
   const iccids = [

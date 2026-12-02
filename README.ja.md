@@ -35,14 +35,13 @@ update();
 
 ## データソースとアーキテクチャ
 
-- **駐車場施設データ**: 駐車場の名称・容量・位置などの静的データは、鯖江市オープンデータプラットフォームが提供するRDFソースから取得します。
-- **リアルタイムセンサーデータ**: 満車・空車のライブ状況は、`mixsoda.io`のCSVエンドポイントから取得します。
-- **データ取得**: クロスオリジンリクエストを処理し、JSONPレスポンスをJSONに変換するために、クライアントサイドのプロキシスクリプト`fetchViaProxy.js`を使用しています。
+- 駐車場の名称・容量・位置などは、鯖江市のRDFのコピーをページと同じサイトから取得します。[同梱のRDF](./data/parking-facilities.rdf)
+- 満空状況は、ブラウザが `mixsoda.io` のCSVをHTTPSで直接取得して更新します。
 - **データバックアップ**: [GitHub Actionsワークフロー](./.github/workflows/scheduled-backup.yml)が毎日 16:31 UTC に実行され、センサーデータをバックアップします。
 
 ## オープンデータ
 
-本プロジェクトは鯖江市が提供するオープンデータを利用しています。
+同梱の駐車場施設RDFは、福井県鯖江市が提供するオープンデータです。[CC BY 2.1 JP](https://creativecommons.org/licenses/by/2.1/jp/)
 
 - [駐車場(福井県鯖江市) - ParkingFacility - オープンデータプラットフォーム | データカタログサイト](https://ckan.odp.jig.jp/ja/dataset/jp-fukui-sabae-953-odp/resource/f4c10f77-cd9e-471e-a2c5-67198371604d)
 
